@@ -1,6 +1,6 @@
 # ClassSync
 
-Aplicação para projetar um PDF pelo notebook e manter automaticamente a página exibida sincronizada nos celulares da turma. O servidor, o PDF e o leitor PDF.js ficam no notebook: depois da instalação, a aula funciona sem Internet em um hotspot/rede local.
+Aplicação para projetar um PDF pelo notebook e manter automaticamente a página exibida sincronizada nos celulares da turma. O servidor, o PDF e o leitor PDF.js ficam no notebook: depois da instalação, a aula funciona com e sem Internet (em um hotspot/rede local).
 
 ## Recursos
 
