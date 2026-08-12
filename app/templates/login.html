@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}ClassSync · Login{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/teacher.css">{% endblock %}
+{% block content %}
+<section class="student-page">
+  <form class="panel controls login-panel" method="post" action="/login">
+    <input type="hidden" name="next" value="{{ next }}">
+    <p class="eyebrow">Professor Mestre</p>
+    <h1>Acesso do professor</h1>
+    <p class="muted login-description">Informe a senha para controlar a apresentação.</p>
+    <label for="password" class="login-label">Senha</label>
+    <input id="password" name="password" type="password" required autofocus>
+    {% if error %}<p class="login-error" role="alert">{{ error }}</p>{% endif %}
+    <button type="submit" class="secondary login-submit">Entrar</button>
+  </form>
+</section>
+{% endblock %}

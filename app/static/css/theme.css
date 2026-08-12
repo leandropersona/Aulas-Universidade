@@ -1,0 +1,85 @@
+:root {
+  color: #111827;
+  background: #ffffff;
+}
+
+body {
+  background: #ffffff;
+  font-weight: 500;
+}
+
+header {
+  border-bottom-color: #d7e0eb;
+  background: #ffffff;
+}
+
+.brand {
+  color: #16233a;
+}
+
+.tag,
+.muted {
+  color: #435166;
+}
+
+.panel,
+.viewer-card {
+  background: #f8fafc;
+  border-color: #d7e0eb;
+}
+
+button.secondary {
+  background: #e5ebf2;
+  color: #1b2a41;
+}
+
+.qr-box {
+  border-top-color: #d7e0eb;
+}
+
+.pdf-viewer {
+  background: #edf2f7;
+}
+
+.pdf-viewer > p {
+  color: #435166;
+}
+
+.pdf-page {
+  box-shadow: 0 4px 30px #1b2a4133;
+}
+
+input {
+  border: 1px solid #b8c5d4;
+  border-radius: 6px;
+  color: #1b2a41;
+  background: #ffffff;
+}
+
+input:focus {
+  outline: 2px solid #62d7b8;
+  outline-offset: 1px;
+}
+
+h1,
+h2,
+h3,
+strong {
+  color: #101827;
+  font-weight: 800;
+}
+
+.network-status {
+  margin: 14px 0 0;
+  color: #344258;
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.network-status[data-state="available"] {
+  color: #08705b;
+}
+
+.network-status[data-state="unavailable"] {
+  color: #a63b2f;
+}

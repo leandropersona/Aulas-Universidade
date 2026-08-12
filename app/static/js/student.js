@@ -1,0 +1,6 @@
+import { PdfViewer } from "/static/js/pdf_viewer.js";
+const status = document.querySelector("#student-status"); let page = 1, version = -1;
+const viewer = new PdfViewer(document.querySelector("#pdf-viewer"), total => status.textContent = `Página ${page} de ${total}`);
+async function openPresentation(nextVersion, nextPage) { version = nextVersion; page = nextPage; try { await viewer.load(version); await viewer.show(page); } catch { status.textContent = "Não foi possível carregar o PDF. Aguarde o professor."; } }
+function connect() { const ws = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/ws/student`); ws.onmessage = async e => { const data = JSON.parse(e.data); if (data.type === "state") { if (data.has_pdf) await openPresentation(data.version, data.page); else status.textContent = "Aguardando o professor enviar a apresentação."; } if (data.type === "pdf_updated") await openPresentation(data.version, data.page); if (data.type === "page_changed") { page = data.page; await viewer.show(page); status.textContent = `Página ${page} de ${viewer.document.numPages}`; } }; ws.onclose = () => { status.textContent = "Reconectando…"; setTimeout(connect, 1500); }; }
+connect(); window.addEventListener("resize", () => viewer.show(page));

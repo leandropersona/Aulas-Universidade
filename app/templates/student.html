@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}ClassSync · Aula{% endblock %}
+{% block content %}
+<section class="student-page">
+  <p class="eyebrow">CLASSYNC</p><h1>Acompanhando a aula</h1>
+  <p id="student-status" class="muted">Conectando ao professor…</p>
+  <section class="viewer-card"><div id="pdf-viewer" class="pdf-viewer"><p>Aguardando o professor enviar a apresentação.</p></div></section>
+</section>
+<script type="module" src="/static/js/student.js"></script>
+{% endblock %}

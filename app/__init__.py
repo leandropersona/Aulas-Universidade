@@ -1,0 +1,1 @@
+"""ClassSync application package."""

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>{% block title %}ClassSync{% endblock %}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/theme.css">
+    {% block head %}{% endblock %}
+  </head>
+  <body>
+    <header><a class="brand" href="/">Class<span>Sync</span></a><span class="tag">Universidade Paulista - Ribeirão Preto</span></header>
+    <main>{% block content %}{% endblock %}</main>
+  </body>
+</html>

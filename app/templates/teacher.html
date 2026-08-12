@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}ClassSync · Professor{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/teacher.css"><meta name="csrf-token" content="{{ csrf_token }}">{% endblock %}
+{% block content %}
+<section class="teacher-layout">
+  <aside class="panel controls">
+    <p class="eyebrow">Professor Mestre</p>
+    <h1>Leandro Persona</h1>
+    <label class="upload" for="pdf-input">Selecionar PDF<input id="pdf-input" type="file" accept="application/pdf"></label>
+    <p id="upload-status" class="muted" aria-live="polite"></p>
+    <div class="navigation">
+      <button id="previous" class="secondary navigation-arrow" type="button" aria-label="Página anterior" title="Página anterior" disabled>‹</button>
+      <strong id="page-label">Página — / —</strong>
+      <button id="next" class="navigation-arrow" type="button" aria-label="Próxima página" title="Próxima página" disabled>›</button>
+    </div>
+    <div class="qr-box">
+      <img id="qr-code" alt="QR Code para entrar na aula">
+      <div class="student-access">
+        <span>Endereço para os alunos</span>
+        <a id="student-url" class="student-url" href="/aluno">/aluno</a>
+      </div>
+    </div>
+    <label class="network-picker" for="network-address">
+      Rede dos alunos
+      <select id="network-address" disabled>
+        <option>Verificando redes...</option>
+      </select>
+    </label>
+    <p id="network-status" class="network-status" role="status">Verificando rede local...</p>
+    <p id="audience" class="muted">0 alunos conectados</p>
+    <button id="open-projector" class="secondary projector-button" type="button">Abrir projetor</button>
+  </aside>
+  <section class="viewer-card"><div id="pdf-viewer" class="pdf-viewer"><p>Envie um PDF para começar.</p></div></section>
+</section>
+<script type="module" src="/static/js/teacher.js"></script>
+{% endblock %}

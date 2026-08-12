@@ -1,0 +1,108 @@
+.projector-button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.controls h1 {
+  white-space: nowrap;
+  font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+}
+
+.navigation-arrow {
+  min-width: 48px;
+  min-height: 44px;
+  padding: 6px 12px;
+  font-size: 2.35rem;
+  line-height: 1;
+}
+
+.qr-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.qr-box img {
+  width: 158px;
+  height: 158px;
+}
+
+.student-url {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #62d7b8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: .9rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.student-access {
+  width: 100%;
+  text-align: center;
+}
+
+.student-access span {
+  display: block;
+  margin-bottom: 4px;
+  color: #aebbd0;
+  font-size: .78rem;
+}
+
+.network-picker {
+  display: block;
+  margin-top: 12px;
+  color: #aebbd0;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.network-picker select {
+  width: 100%;
+  margin-top: 5px;
+  padding: .6rem;
+  border: 1px solid #2a3953;
+  border-radius: 7px;
+  background: #101827;
+  color: #ecf2ff;
+  font: inherit;
+}
+
+.login-panel {
+  width: min(100%, 390px);
+  margin: clamp(20px, 8vh, 84px) auto;
+}
+
+.login-panel h1 {
+  margin-bottom: 6px;
+}
+
+.login-description {
+  margin: 0 0 24px;
+}
+
+.login-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #435166;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.login-panel input[type="password"] {
+  width: 100%;
+  padding: .75rem;
+}
+
+.login-error {
+  margin: 10px 0 0;
+  color: #a63b2f;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.login-submit {
+  width: 100%;
+  margin-top: 20px;
+}
